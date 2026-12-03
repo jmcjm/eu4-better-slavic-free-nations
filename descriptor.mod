@@ -6,5 +6,5 @@ tags={
 dependencies={
 	"Better Slavic"
 }
-name="Better Slavic: Free Peoples"
+name="Better Slavic: Free Nations"
 supported_version="v1.37.*"

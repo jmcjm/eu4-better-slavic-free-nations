@@ -1,4 +1,4 @@
-# Better Slavic: Free Peoples
+# Better Slavic: Free Nations
 
 Europa Universalis IV addon that starts the 1444 game with three extra independent Slavic and Carpathian countries:
 
