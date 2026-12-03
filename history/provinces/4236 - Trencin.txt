@@ -1,7 +1,7 @@
 #4236 - Trencin
 
 owner = SLO
-controller = SLO 
+controller = SLO
 culture = slovak
 religion = catholic
 capital = "Trencin"
@@ -32,6 +32,8 @@ discovered_by = QAS
 	controller = HUN
 	add_core = HUN
 }
+1490.1.1 = { controller = HAB } # Occupied
+1491.11.7 = { controller = HUN }
 1526.8.30 = {
 	owner = HAB
 	controller = HAB

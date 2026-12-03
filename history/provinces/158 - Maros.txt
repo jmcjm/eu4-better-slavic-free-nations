@@ -1,7 +1,7 @@
 #158 - Maros
 
 owner = TRA
-controller = TRA 
+controller = TRA
 culture = transylvanian #Szeklers
 religion = catholic
 capital = "Targu Mures"

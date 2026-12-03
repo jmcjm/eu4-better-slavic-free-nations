@@ -1,7 +1,7 @@
 #1951 - Hunyad
 
 owner = TRA
-controller = TRA 
+controller = TRA
 culture = transylvanian #Transylvanian Saxons
 religion = catholic
 capital = "Sibiu"

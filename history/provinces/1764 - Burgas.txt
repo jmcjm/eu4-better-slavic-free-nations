@@ -21,6 +21,8 @@ discovered_by = nomad_group
 1444.1.1 = {
 	add_core = BYZ
 }
+
+
 1447.1.1 = { owner = TUR controller = TUR add_core = TUR } # Annexed to Ottomans
 1447.1.2 = { unrest = 7 } # Oppositions around Tarnovo
 1555.1.1 = { unrest = 5 } # General discontent against the Janissaries' dominance

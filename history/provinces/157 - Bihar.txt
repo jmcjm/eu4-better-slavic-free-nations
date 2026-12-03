@@ -1,7 +1,7 @@
 #157 - Bihar
 
 owner = TRA
-controller = TRA 
+controller = TRA
 culture = transylvanian
 religion = orthodox
 capital = "Oradea"
@@ -21,6 +21,7 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
+
 
 1465.1.24 = {
 	owner = HUN
